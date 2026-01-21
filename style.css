@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+body {
+    background-color: #ebe8e8;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    background: lightpink;
+    padding: 15px 0;
+    height: 150px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+
+
+/* Search Bar */
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 4px solid #ccc;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fff;
+    width: 800px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 8px 12px;
+    width: 180px;
+}
+
+.search-box button {
+    border: none;
+    background: #ff523b;
+    color: #fff;
+    padding: 8px 12px;
+    cursor: pointer;
+    margin-left: auto;
+    height: 50px;
+}
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+   
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+   
+}
+
+/* Cart */
+.cart {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+ 
+}
+
+/* HERO SECTION */
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+
+.col-2 {
+    flex: 1;
+}
+
+.col-2 img {
+    width: 100%;
+}
+
+h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #ff523b;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+
+
+/* HERO */
+    .hero {
+      margin: 20px;
+      background: url("https://via.placeholder.com/1400x300") center/cover no-repeat;
+      height: 10px;
+      border-radius: 4px;
+      
+    }
+
+    /* CATEGORY */
+    .categories {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      background: white;
+      margin: 20px;
+      border-radius: 4px;
+    }
+
+    .category {
+      text-align: center;
+      box-shadow: 0 15px 6px lightseagreen(0,0,0,0,1);
+      border-radius: 40px;
+      border: 2px solid black;
+      background-color: rgb(172, 240, 172);
+
+    }
+
+    .category img {
+      width: 400px;
+      height: 300px;
+      margin-bottom: 10px; 
+      object-fit: contain;
+      text-align: center;
+   
+    }
+    .category{
+      border: 1px solid #ddd;
+      padding: 15px;
+      text-align: center;
+      border-radius: 4px;
+      transition: transform 0.2s;
+    }
+    
+
+    /* PRODUCTS */
+    .products {
+      margin: 20px;
+      background: white;
+      padding: 20px;
+      border-radius: 4px;
+    }
+
+    .products h2 {
+      margin-bottom: 20px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      border: 1px solid #ddd;
+      padding: 15px;
+      text-align: center;
+      border-radius: 4px;
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.03);
+    }
+
+    .product-card img {
+      width: 400px;
+      height: 300px;
+      object-fit: contain;
+       background-color: rgb(172, 240, 172);
+    }
+
+    .product-card h4 {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    .price {
+      color: green;
+      font-weight: bold;
+    }
+
+    /* Footer styling */
+footer {
+    background-color: rgb(160, 160, 250);   /* Dark background */
+    color: black;
+    padding: 40px 0;
+    margin-top: 40px;
+}
+
+/* Footer content layout */
+.footer-content logo{
+   display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+    margin-left: 20px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Headings */
+.footer-content h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ffcc00;
+}
+
+/* Footer links (h4 items) */
+.footer-content h4 {
+    font-size: 14px;
+    font-weight: normal;
+    margin: 8px 0;
+    cursor: pointer;
+    color: #0f0b0b;
+}
+
+/* Hover effect */
+.footer-content h4:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-content div {
+        margin-bottom: 20px;
+    }
+}
+
+  </style>
+</head>
+
+<body>
